@@ -1,1 +1,3 @@
-print('Привет')
+2 + 2
+
+print('Я в Python')
