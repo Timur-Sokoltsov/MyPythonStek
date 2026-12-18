@@ -6,7 +6,10 @@ print(is_even(5))  # False
 
 
 def sum_list(numbers):
-    return sum(numbers)
+    total = 0
+    for i in range (1, numbers + 1):
+        total += i
+    return total
 
 print(sum_list([1, 2, 3]))  # 6
 
