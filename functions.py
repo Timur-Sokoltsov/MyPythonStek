@@ -1,0 +1,29 @@
+def is_even(n):
+    return True if n % 2 == 0 else False
+
+print(is_even(4))  # True
+print(is_even(5))  # False
+
+
+def sum_list(numbers):
+    return sum(numbers)
+
+print(sum_list([1, 2, 3]))  # 6
+
+
+def count_vowels(text):
+    total = 0
+    for i in text:
+        if i in 'aeiou':
+            total += 1
+    
+    return total
+
+print(count_vowels("hello"))  # 2
+
+
+def make_greeting(name, punctuation='!'):
+    return f'Привет, {name}{punctuation}'
+
+print(make_greeting("Тимур"))        # Привет, Тимур!
+print(make_greeting("Тимур", "?"))   # Привет, Тимур?
