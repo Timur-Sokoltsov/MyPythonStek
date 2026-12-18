@@ -2,7 +2,7 @@
 # Сумма чисел от 1 до n
 
 def sum_n(n):
-    total = sum(range(1, n + 1))
+    total = sum(range(1, int(n) + 1))
 
     return(total)
 
@@ -23,4 +23,6 @@ def max_and_min(numbers):
     
     return f'max = {max(arr)} min = {min(arr)}'
 
-print(max_and_min(input()))
+print(sum_n(input('Укажите число: ')))
+print(inverse(input('Введите текст: ')))
+print(max_and_min(input('Укажите 5 чисел через пробел: ')))
