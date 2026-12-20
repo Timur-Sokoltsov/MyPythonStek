@@ -30,3 +30,18 @@ def make_greeting(name, punctuation='!'):
 
 print(make_greeting("Тимур"))        # Привет, Тимур!
 print(make_greeting("Тимур", "?"))   # Привет, Тимур?
+
+
+# Проверка
+
+print(is_even(4))
+print(is_even(5))
+print(is_even(10))
+
+print(sum_list([1, 2, 3]))
+print(sum_list([10, 20]))
+print(sum_list([]))
+
+print(count_vowels("hello"))
+print(count_vowels("python"))
+print(count_vowels(""))
